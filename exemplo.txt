@@ -1,0 +1,9 @@
+Este é um arquivo de exemplo criado diretamente no GitHub.
+
+Vamos usar este arquivo para demonstrar como funciona o comando git pull.
+
+Quando você executa o comando git pull, o Git faz duas coisas:
+1. Busca as alterações do repositório remoto (git fetch)
+2. Integra essas alterações ao seu repositório local (git merge)
+
+Este arquivo simula uma alteração feita por outro colaborador no projeto.
